@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popular Places - TravelGo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header-nav">
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="#" class="logo-brand"><i class="fa-solid fa-leaf text-accent"></i> Travel<span
+                        class="text-accent">Go</span></a>
+            </div>
+
+            <nav class="nav-tools">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT</a></li>
+                    <li><a href="./places.html"  class="active">PLACES</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                    <li><a href="#" class="search-trigger"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                </ul>
+                <div class="fa-solid fa-bars" id="menu-btn"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="inner-hero-container places-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-text-content">
+                <h1 class="main-headline">Our Destinations</h1>
+                <p class="sub-headline">Explore our perfectly structured tour layouts and premium global hotspots</p>
+                <hr class="headline-divider">
+            </div>
+        </section>
+
+        <section class="filter-section">
+            <div class="filter-container">
+                <button class="filter-btn active">All Places</button>
+                <button class="filter-btn">Europe</button>
+                <button class="filter-btn">Asia</button>
+                <button class="filter-btn">Islands</button>
+                <button class="filter-btn">Middle East</button>
+            </div>
+        </section>
+
+        <section class="content-grid" style="padding-top: 20px;">
+            <div class="grid-container">
+
+                <article class="grid-module col-4">
+                    <div class="image-wrapper">
+                        <img src="https://t4.ftcdn.net/jpg/02/96/15/35/360_F_296153501_B34baBHDkFXbl5RmzxpiOumF4LHGCvAE.jpg" alt="Paris">
+                        <span class="badge price-badge">$1,200</span>
+                    </div>
+                    <div class="text-block destination-block">
+                        <div class="meta-tags">
+                            <span><i class="fa-solid fa-clock"></i> 6 Days</span>
+                            <span><i class="fa-solid fa-star text-accent"></i> 4.9</span>
+                        </div>
+                        <h3>Paris, France</h3>
+                        <p>Explore architectural structural marvels, iconic museums, and fine European dining.</p>
+                        <a href="#" class="book-now-btn">Book Package</a>
+                    </div>
+                </article>
+
+                <article class="grid-module col-4">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/flagged/photo-1559717865-a99cac1c95d8?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Dubai">
+                        <span class="badge price-badge">$1,500</span>
+                    </div>
+                    <div class="text-block destination-block">
+                        <div class="meta-tags">
+                            <span><i class="fa-solid fa-clock"></i> 5 Days</span>
+                            <span><i class="fa-solid fa-star text-accent"></i> 4.8</span>
+                        </div>
+                        <h3>Dubai, UAE</h3>
+                        <p>Experience standard skyscraper luxury, desert safaris, and modern shopping architectures.</p>
+                        <a href="#" class="book-now-btn">Book Package</a>
+                    </div>
+                </article>
+
+                <article class="grid-module col-4">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Maldives">
+                        <span class="badge price-badge">$1,800</span>
+                    </div>
+                    <div class="text-block destination-block">
+                        <div class="meta-tags">
+                            <span><i class="fa-solid fa-clock"></i> 7 Days</span>
+                            <span><i class="fa-solid fa-star text-accent"></i> 5.0</span>
+                        </div>
+                        <h3>Maldives Atolls</h3>
+                        <p>Relax in ultimate comfort across clear tropical blue ocean waves and premium water villas.</p>
+                        <a href="#" class="book-now-btn">Book Package</a>
+                    </div>
+                </article>
+
+                <article class="grid-module col-4">
+                    <div class="image-wrapper">
+                        <img src="https://t3.ftcdn.net/jpg/00/87/16/40/360_F_87164057_AAF0KRfPw8ifqoBRjyxOAgzKcvKux0Hy.jpg" alt="Turkey">
+                        <span class="badge price-badge">$990</span>
+                    </div>
+                    <div class="text-block destination-block">
+                        <div class="meta-tags">
+                            <span><i class="fa-solid fa-clock"></i> 6 Days</span>
+                            <span><i class="fa-solid fa-star text-accent"></i> 4.7</span>
+                        </div>
+                        <h3>Cappadocia, Turkey</h3>
+                        <p>Witness famous hot air balloons floating seamlessly over stunning rocky geometric landscapes.</p>
+                        <a href="#" class="book-now-btn">Book Package</a>
+                    </div>
+                </article>
+
+                <article class="grid-module col-4">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?fm=jpg&q=60&w=600" alt="Bali">
+                        <span class="badge price-badge">$1,100</span>
+                    </div>
+                    <div class="text-block destination-block">
+                        <div class="meta-tags">
+                            <span><i class="fa-solid fa-clock"></i> 8 Days</span>
+                            <span><i class="fa-solid fa-star text-accent"></i> 4.9</span>
+                        </div>
+                        <h3>Bali, Indonesia</h3>
+                        <p>Immerse yourself into deep tropical heritage, clean rainforest tracking, and peaceful beaches.</p>
+                        <a href="#" class="book-now-btn">Book Package</a>
+                    </div>
+                </article>
+
+                <article class="grid-module col-4">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?fm=jpg&q=60&w=600" alt="Tokyo">
+                        <span class="badge price-badge">$1,400</span>
+                    </div>
+                    <div class="text-block destination-block">
+                        <div class="meta-tags">
+                            <span><i class="fa-solid fa-clock"></i> 5 Days</span>
+                            <span><i class="fa-solid fa-star text-accent"></i> 4.8</span>
+                        </div>
+                        <h3>Tokyo, Japan</h3>
+                        <p>See high-tech future neon visual architectures standing next to traditional semantic shrines.</p>
+                        <a href="#" class="book-now-btn">Book Package</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+
+                <address class="contact-info-block">
+                    <h3>CONTACT INFO</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> 101 Innovation Way, DecodeLabs HQ</p>
+                    <p><i class="fa-solid fa-envelope"></i> booking@travelgo.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +1 (555) 019-2026</p>
+                </address>
+
+                <div class="footer-links-block">
+                    <h3>DESTINATIONS</h3>
+                    <ul>
+                        <li><a href="#">Europe Packages</a></li>
+                        <li><a href="#">Maldives Resorts</a></li>
+                        <li><a href="#">Asia Eco-Tours</a></li>
+                        <li><a href="#">Luxury Cruises</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-audit-block">
+                    <h3>VISUAL COMPLIANCE</h3>
+                    <p>Batch Year: 2026</p>
+                    <p>Track: Visual Architecture Verification</p>
+                    <p class="status-badge"><i class="fa-solid fa-circle-check"></i> AUDIT PASSED</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TravelGo. All rights reserved. Industrial Training Web Layout.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -99,6 +99,7 @@ body {
     cursor: pointer;
     display: none;
 }
+
 /* Navbar  End */
 
 
@@ -203,6 +204,7 @@ body {
     font-size: 13px;
     color: #6c757d;
 }
+
 /* Footer End  */
 
 
@@ -405,7 +407,7 @@ body {
 
 /* about.html Start  */
 .inner-hero-container {
-    height: 45vh; 
+    height: 45vh;
     width: 100%;
     position: relative;
     background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?fm=jpg&q=60&w=3000&auto=format&fit=crop") center/cover no-repeat;
@@ -490,7 +492,7 @@ body {
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 
 
@@ -598,8 +600,13 @@ body {
     background: url("https://plus.unsplash.com/premium_photo-1661916762370-4768aa1fc4c4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover no-repeat;
 }
 
-.col-5 { grid-column: span 5; }
-.col-7 { grid-column: span 7; }
+.col-5 {
+    grid-column: span 5;
+}
+
+.col-7 {
+    grid-column: span 7;
+}
 
 .contact-info-card {
     background-color: var(--neutral-light);
@@ -640,7 +647,7 @@ body {
     align-items: center;
     justify-content: center;
     border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
     border: 1px solid #e9ecef;
 }
 
@@ -846,8 +853,11 @@ body {
         gap: 30px;
     }
 }
+
 @media (max-width: 992px) {
-    .text-heavy-module, .col-8 {
+
+    .text-heavy-module,
+    .col-8 {
         grid-column: span 12;
     }
 }
@@ -863,13 +873,42 @@ body {
     .filter-container {
         gap: 8px;
     }
+
     .filter-btn {
         padding: 8px 16px;
         font-size: 13px;
     }
+
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        /* Hide off-screen by default */
+        width: 250px;
+        background-color: #fff;
+        flex-direction: column;
+        transition: right 0.3s ease-in-out;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Jab JS se 'active' class add hogi */
+    .nav-links.active {
+        right: 0;
+        /* Slide into view */
+    }
+
+    #menu-btn {
+        display: block;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
 }
+
 @media (max-width: 992px) {
-    .col-5, .col-7 {
+
+    .col-5,
+    .col-7 {
         grid-column: span 12;
     }
 }
